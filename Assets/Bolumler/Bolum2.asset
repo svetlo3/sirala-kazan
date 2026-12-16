@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bebe7aa5e309d34e87be28005be97e3, type: 3}
+  m_Name: Bolum2
+  m_EditorClassIdentifier: Assembly-CSharp::BolumVerisi
+  baslik: "2. B\xF6l\xFCm: \xC7ocuk Pantolonlar\u0131"
+  gorsel: {fileID: 21300000, guid: 67deef06b99b76241a367852a16bb9a0, type: 3}
+  bedenler:
+  - "2 Ya\u015F"
+  - "3 Ya\u015F"
+  - "4 Ya\u015F"
+  - "5 Ya\u015F"
+  - "6 Ya\u015F"
+  - "7 Ya\u015F"
+  - "8 Ya\u015F"
+  - "9 Ya\u015F"
+  enKucukOran: 0.5
+  yukseklik: 380
+  etiketGoster: 0
+  duzen: 0
+  renkler:
+  - {r: 1, g: 1, b: 1, a: 1}
