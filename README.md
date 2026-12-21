@@ -2,20 +2,19 @@
 
 Nisanur Özayaz - 2506127007 - Oyunlaştırma Final Projesi
 
-Oyunlaştırma dersi final projesi. ebebek mağazasında bebek ve çocuk kıyafetlerini bedenlerine göre küçükten büyüğe sıraladığın 2D bir Unity oyunu.
+ebebek mağazasında karışmış ürünleri bedenlerine göre küçükten büyüğe sıraladığın 2D bir Unity oyunu.
 
-- 3 bölüm: bebek bodyleri, çocuk pantolonları, çocuk ayakkabıları
-- Puan, rozetler, liderlik tablosu, süreye göre indirim kuponu
+- 4 bölüm: bebek bodyleri (5), çocuk pantolonları (7), çocuk ayakkabıları (9), bebek emzikleri (11)
+- Puan, bölüm yıldızları, rozetler, liderlik tablosu, süreye göre indirim kuponu
 - Unity 6 (6000.3), WebGL ve Windows
 
-**Oyna:** GitHub Pages bağlantısı bu deponun sağ tarafındaki Pages linkinde.
-
-Kullanılan görsel, ses ve font kaynakları `Assets/Kaynaklar/Kaynaklar.txt` dosyasındadır. ebebek logosu ve markası ebebek'e aittir; yalnızca eğitim amaçlı kullanılmıştır.
+Oyna: https://svetlo3.github.io/sirala-kazan/
 
 ## Kaynaklar
 
-- Arayüz: Kenney UI Pack, UI Pack Adventure, Game Icons, Particle Pack (CC0) - https://kenney.nl
-- Kıyafet ve mağaza görselleri: FreeSVG.org (Public Domain)
+- Logo: ebebek (e-bebek.com), sadece eğitim amaçlı
+- Kıyafet, emzik, askı ve raf görselleri: FreeSVG.org (Public Domain)
+- Arayüz, ikonlar, efektler, arka plan: Kenney (CC0)
 - Sesler: Kenney Interface Sounds ve Music Jingles (CC0)
 - Müzik: Flowerbed Fields - Zane Little Music, OpenGameArt (CC0)
-- Yazı tipleri: Mali - Cadson Demak (SIL Open Font License 1.1), Luckiest Guy - Astigmatic (Apache License 2.0)
+- Yazı tipleri: Baloo 2 (SIL OFL 1.1), Luckiest Guy (Apache 2.0)

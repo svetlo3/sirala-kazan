@@ -24,10 +24,9 @@ MonoBehaviour:
   - 26
   - 27
   - 28
-  - 29
   enKucukOran: 0.62
   yukseklik: 140
-  etiketGoster: 0
   duzen: 1
+  tabela: AYAKKABI REYONU
   renkler:
   - {r: 1, g: 1, b: 1, a: 1}
