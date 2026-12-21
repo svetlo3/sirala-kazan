@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 860e17c43ca831041b16aa88851ff7d0
+guid: 86e4fe3fb0771034e8ff29f55436a14d
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Mali
+  - Baloo 2
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
