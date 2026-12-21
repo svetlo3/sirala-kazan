@@ -8,8 +8,6 @@ public class Kiyafet : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragH
     public Image parilti;
     public Image aski;
     public Image govde;
-    public GameObject etiket;
-    public Text etiketYazisi;
 
     [HideInInspector] public int beden;
     [HideInInspector] public int yer;
@@ -61,10 +59,6 @@ public class Kiyafet : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragH
         Yerlestir(govde.rectTransform, asili, new Vector2(0, asili ? -askiBoyu * 0.55f : 0), new Vector2(w, h));
         Yerlestir(parilti.rectTransform, asili, new Vector2(0, asili ? 24 : -10), new Vector2(w + 30, h + askiBoyu * 0.6f + 30));
         rt.sizeDelta = new Vector2(w, h + askiBoyu * 0.55f);
-
-        etiket.SetActive(bolum.etiketGoster);
-        etiketYazisi.text = bolum.bedenler[bedenNo];
-        Yerlestir((RectTransform)etiket.transform, asili, new Vector2(0, asili ? -askiBoyu * 0.55f - h - 10 : -60), new Vector2(150, 48));
 
         Sec(false);
     }

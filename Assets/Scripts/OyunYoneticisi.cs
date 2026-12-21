@@ -44,9 +44,11 @@ public class OyunYoneticisi : MonoBehaviour
     public GameObject antrenmanButonlari;
     public GameObject sonrakiBolumButonu;
     public GameObject sonucButonu;
+    public YildizGosterge bolumSonuYildizlari;
 
     [Header("Bölüm seçimi")]
     public Button[] bolumButonlari;
+    public YildizGosterge[] bolumKartYildizlari;
 
     [Header("Sonuç")]
     public Image kuponZemini;
@@ -58,6 +60,7 @@ public class OyunYoneticisi : MonoBehaviour
     public RozetKarti[] sonucRozetleri;
     public InputField isimKutusu;
     public LiderlikTablosu liderlik;
+    public Konfeti konfeti;
 
     [Header("Renkler")]
     public Color turuncu;
@@ -148,6 +151,7 @@ public class OyunYoneticisi : MonoBehaviour
             bolumButonlari[i].interactable = acikMi;
             bolumButonlari[i].image.color = acikMi ? turuncu : gri;
             bolumButonlari[i].GetComponentInChildren<Text>().text = acikMi ? "Oyna" : "Kilitli";
+            if (i < bolumKartYildizlari.Length) bolumKartYildizlari[i].Goster(Kayit.Yildiz(i), false);
         }
     }
 
@@ -242,6 +246,8 @@ public class OyunYoneticisi : MonoBehaviour
         Kayit.AcikBolum = bolumNo + 2;
         puanYazisi.text = "Puan: " + toplamPuan;
         SesYoneticisi.Cal(Ses.Seviye);
+        int yildiz = YildizHesapla(adet, bolumSuresi);
+        Kayit.YildizKaydet(bolumNo, yildiz);
 
         string bilgi = "Bölüm süresi: " + Kayit.SureYaz(bolumSuresi) + "\nHamle: " + hamle + "\n+" + kazanilan + " puan";
         if (turModu) bilgi += "\nToplam süre: " + Kayit.SureYaz(toplamSure);
@@ -253,6 +259,15 @@ public class OyunYoneticisi : MonoBehaviour
         sonrakiBolumButonu.SetActive(!sonBolum);
         sonucButonu.SetActive(sonBolum);
         bolumBittiPenceresi.SetActive(true);
+        bolumSonuYildizlari.Goster(yildiz, true);
+        konfeti.Patlat();
+    }
+
+    int YildizHesapla(int adet, float sure)
+    {
+        if (sure <= adet * 2f) return 3;
+        if (sure <= adet * 3.5f) return 2;
+        return 1;
     }
 
     public void SonrakiBolum()
@@ -310,6 +325,7 @@ public class OyunYoneticisi : MonoBehaviour
             sira++;
         }
         if (yeniRozetler.Count > 0) StartCoroutine(GecikmeliSes(Ses.Rozet, 0.5f));
+        if (indirim > 0) konfeti.Patlat();
 
         isimKutusu.text = "";
     }

@@ -3,21 +3,25 @@ using UnityEngine.UI;
 
 public class SesButonu : MonoBehaviour
 {
+    public Image ikon;
+    public Sprite acikIkon;
+    public Sprite kapaliIkon;
     public Text yazi;
 
     void OnEnable()
     {
-        Yaz();
+        Guncelle();
     }
 
     public void Tikla()
     {
         SesYoneticisi.ornek.AcKapa();
-        Yaz();
+        Guncelle();
     }
 
-    void Yaz()
+    void Guncelle()
     {
-        yazi.text = Kayit.SesAcik ? "Ses: Açık" : "Ses: Kapalı";
+        if (ikon != null) ikon.sprite = Kayit.SesAcik ? acikIkon : kapaliIkon;
+        if (yazi != null) yazi.text = Kayit.SesAcik ? "Ses: Açık" : "Ses: Kapalı";
     }
 }

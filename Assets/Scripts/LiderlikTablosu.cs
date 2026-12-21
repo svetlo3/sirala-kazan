@@ -7,6 +7,7 @@ public class SkorSatiri
     public GameObject satir;
     public Image zemin;
     public Text sira, isim, sure, puan, indirim;
+    public Image madalya;
 }
 
 public class LiderlikTablosu : MonoBehaviour
@@ -15,6 +16,7 @@ public class LiderlikTablosu : MonoBehaviour
 
     public Font kalin, normal;
     public Color yaziRengi, birinciRengi, vurguRengi, zebraRengi;
+    public Color altin, gumus, bronz;
 
     public void Goster(int vurgulu)
     {
@@ -32,7 +34,13 @@ public class LiderlikTablosu : MonoBehaviour
             else if (i % 2 == 0) s.zemin.color = zebraRengi;
             else s.zemin.color = Color.clear;
 
-            s.sira.text = (i + 1) + ".";
+            bool madalyali = dolu && i < 3;
+            if (s.madalya != null)
+            {
+                s.madalya.gameObject.SetActive(madalyali);
+                if (madalyali) s.madalya.color = i == 0 ? altin : i == 1 ? gumus : bronz;
+            }
+            s.sira.text = madalyali ? "" : (i + 1) + ".";
             s.isim.text = dolu ? skorlar[i].isim : "---";
             s.sure.text = dolu ? Kayit.SureYaz(skorlar[i].sure) : "---";
             s.puan.text = dolu ? skorlar[i].puan.ToString() : "---";

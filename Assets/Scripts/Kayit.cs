@@ -64,6 +64,18 @@ public static class Kayit
         }
     }
 
+    public static int Yildiz(int bolum)
+    {
+        return PlayerPrefs.GetInt("yildiz_" + bolum, 0);
+    }
+
+    public static void YildizKaydet(int bolum, int yildiz)
+    {
+        if (yildiz <= Yildiz(bolum)) return;
+        PlayerPrefs.SetInt("yildiz_" + bolum, yildiz);
+        PlayerPrefs.Save();
+    }
+
     public static string SureYaz(float saniye)
     {
         int dk = (int)(saniye / 60f);

@@ -10,7 +10,6 @@ public class BolumVerisi : ScriptableObject
     public string[] bedenler;
     public float enKucukOran = 0.5f;
     public float yukseklik = 330f;
-    public bool etiketGoster;
     public Duzen duzen;
     public Color[] renkler = { Color.white };
 }
