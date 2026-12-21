@@ -9,3 +9,11 @@ Oyunlaştırma dersi final projesi. ebebek mağazasında bebek ve çocuk kıyafe
 **Oyna:** GitHub Pages bağlantısı bu deponun sağ tarafındaki Pages linkinde.
 
 Kullanılan görsel, ses ve font kaynakları `Assets/Kaynaklar/Kaynaklar.txt` dosyasındadır. ebebek logosu ve markası ebebek'e aittir; yalnızca eğitim amaçlı kullanılmıştır.
+
+## Kaynaklar
+
+- Arayüz: Kenney UI Pack, UI Pack Adventure, Game Icons, Particle Pack (CC0) - https://kenney.nl
+- Kıyafet ve mağaza görselleri: FreeSVG.org (Public Domain)
+- Sesler: Kenney Interface Sounds ve Music Jingles (CC0)
+- Müzik: Flowerbed Fields - Zane Little Music, OpenGameArt (CC0)
+- Yazı tipi: Mali - Cadson Demak, SIL Open Font License 1.1
