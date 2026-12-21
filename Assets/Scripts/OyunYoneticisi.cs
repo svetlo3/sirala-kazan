@@ -197,7 +197,7 @@ public class OyunYoneticisi : MonoBehaviour
         hamle = 0;
 
         var bolum = bolumler[no];
-        bolumAdiYazisi.text = bolum.baslik;
+        bolumAdiYazisi.text = bolum.baslik.ToUpper(new System.Globalization.CultureInfo("tr-TR"));
         sureYazisi.text = Kayit.SureYaz(toplamSure);
         puanYazisi.text = "Puan: " + toplamPuan;
         for (int i = 0; i < ilerlemeNoktalari.Length; i++)
@@ -206,7 +206,7 @@ public class OyunYoneticisi : MonoBehaviour
         siralama.Baslat(bolum);
         siralama.oynanabilir = false;
 
-        bolumNoYazisi.text = (no + 1) + ". Bölüm";
+        bolumNoYazisi.text = (no + 1) + ". BÖLÜM";
         bolumBaslaPenceresi.SetActive(true);
     }
 
@@ -314,7 +314,7 @@ public class OyunYoneticisi : MonoBehaviour
         RozetVer("altin", indirim >= 15, yeniRozetler);
 
         kuponZemini.color = indirim > 0 ? turuncu : gri;
-        indirimYazisi.text = indirim > 0 ? "%" + indirim + " İNDİRİM" : "Biraz daha hızlı!";
+        indirimYazisi.text = indirim > 0 ? "%" + indirim + " İNDİRİM" : "BİRAZ DAHA HIZLI!";
         indirimYazisi.fontSize = indirim > 0 ? 84 : 60;
         kuponYazisi.text = indirim > 0
             ? "Tebrikler! Temsili kupon kodun:"

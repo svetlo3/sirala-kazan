@@ -6,22 +6,23 @@ public class SkorSatiri
 {
     public GameObject satir;
     public Image zemin;
-    public Text sira, isim, sure, puan, indirim;
-    public Image madalya;
+    public Image sira;
+    public Text siraYazisi, isim, sure, puan, indirim;
 }
 
 public class LiderlikTablosu : MonoBehaviour
 {
+    public RectTransform panel;
     public SkorSatiri[] satirlar;
 
-    public Font kalin, normal;
-    public Color yaziRengi, birinciRengi, vurguRengi, zebraRengi;
-    public Color altin, gumus, bronz;
+    public Color altin, gumus, bronz, mavi;
+    public Color satirRengi, yeniSatirRengi;
 
     public void Goster(int vurgulu)
     {
         var skorlar = Kayit.Skorlar();
         int gorunen = Mathf.Clamp(skorlar.Count, 5, satirlar.Length);
+        panel.sizeDelta = new Vector2(panel.sizeDelta.x, 110 + gorunen * 50);
 
         for (int i = 0; i < satirlar.Length; i++)
         {
@@ -30,28 +31,19 @@ public class LiderlikTablosu : MonoBehaviour
             if (i >= gorunen) continue;
 
             bool dolu = i < skorlar.Count;
-            if (i == vurgulu) s.zemin.color = vurguRengi;
-            else if (i % 2 == 0) s.zemin.color = zebraRengi;
-            else s.zemin.color = Color.clear;
+            Color derece = !dolu ? mavi : i == 0 ? altin : i == 1 ? gumus : i == 2 ? bronz : mavi;
+            s.sira.color = derece;
+            s.siraYazisi.text = (i + 1).ToString();
 
-            bool madalyali = dolu && i < 3;
-            if (s.madalya != null)
-            {
-                s.madalya.gameObject.SetActive(madalyali);
-                if (madalyali) s.madalya.color = i == 0 ? altin : i == 1 ? gumus : bronz;
-            }
-            s.sira.text = madalyali ? "" : (i + 1) + ".";
-            s.isim.text = dolu ? skorlar[i].isim : "---";
-            s.sure.text = dolu ? Kayit.SureYaz(skorlar[i].sure) : "---";
-            s.puan.text = dolu ? skorlar[i].puan.ToString() : "---";
-            s.indirim.text = !dolu ? "---" : skorlar[i].indirim > 0 ? "%" + skorlar[i].indirim : "-";
+            Color zemin = i == vurgulu ? yeniSatirRengi : satirRengi;
+            if (dolu && i < 3 && i != vurgulu) zemin = Color.Lerp(Color.white, derece, 0.35f);
+            zemin.a = dolu ? 1f : 0.55f;
+            s.zemin.color = zemin;
 
-            Color renk = i == 0 && dolu ? birinciRengi : yaziRengi;
-            foreach (var t in new[] { s.sira, s.isim, s.sure, s.puan, s.indirim })
-            {
-                t.color = renk;
-                t.font = i == vurgulu ? kalin : normal;
-            }
+            s.isim.text = dolu ? skorlar[i].isim : "-";
+            s.sure.text = dolu ? Kayit.SureYaz(skorlar[i].sure) : "-";
+            s.puan.text = dolu ? skorlar[i].puan.ToString() : "-";
+            s.indirim.text = !dolu ? "-" : skorlar[i].indirim > 0 ? "%" + skorlar[i].indirim : "-";
         }
     }
 }
