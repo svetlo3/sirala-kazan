@@ -11,5 +11,6 @@ public class BolumVerisi : ScriptableObject
     public float enKucukOran = 0.5f;
     public float yukseklik = 330f;
     public Duzen duzen;
+    public string tabela;
     public Color[] renkler = { Color.white };
 }

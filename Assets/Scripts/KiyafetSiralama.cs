@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class KiyafetSiralama : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class KiyafetSiralama : MonoBehaviour
     public RectTransform alan;
     public GameObject askilik;
     public GameObject raf;
+    public Text tabelaYazisi;
     public float askiY = 250f;
     public float rafY = -40f;
 
@@ -28,6 +30,7 @@ public class KiyafetSiralama : MonoBehaviour
         bool asili = bolum.duzen == Duzen.Aski;
         askilik.SetActive(asili);
         raf.SetActive(!asili);
+        if (!asili) tabelaYazisi.text = bolum.tabela;
 
         float genislik = asili ? 1640f : 1800f;
         float yerGenisligi = genislik / n;
