@@ -9,7 +9,7 @@ public class OyunYoneticisi : MonoBehaviour
     public BolumVerisi[] bolumler;
     public KiyafetSiralama siralama;
 
-    [Header("İndirim süreleri (3 bölüm toplamı, saniye)")]
+    [Header("İndirim süreleri (saniye)")]
     public float altinSure = 30f;
     public float gumusSure = 40f;
     public float bronzSure = 50f;
