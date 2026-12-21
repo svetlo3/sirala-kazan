@@ -783,6 +783,7 @@ GameObject:
   - component: {fileID: 47394589}
   - component: {fileID: 47394588}
   - component: {fileID: 47394587}
+  - component: {fileID: 47394590}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -806,8 +807,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.199997, y: 4}
-  m_SizeDelta: {x: -56.399998, y: -8}
+  m_AnchoredPosition: {x: 25, y: -4.799999}
+  m_SizeDelta: {x: -98, y: -9.599998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &47394587
 MonoBehaviour:
@@ -845,19 +846,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 37
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 37
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Ana Men\xFC"
+    m_LineSpacing: 1
+  m_Text: "ANA MEN\xDC"
 --- !u!222 &47394589
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -866,6 +867,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 47394585}
   m_CullTransparentMesh: 1
+--- !u!114 &47394590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 47394585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.3019608, g: 0.23941177, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &52447280
 GameObject:
   m_ObjectHideFlags: 0
@@ -1044,6 +1060,7 @@ GameObject:
   - component: {fileID: 56994746}
   - component: {fileID: 56994745}
   - component: {fileID: 56994744}
+  - component: {fileID: 56994747}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -1067,8 +1084,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.199997, y: 4}
-  m_SizeDelta: {x: -56.399998, y: -8}
+  m_AnchoredPosition: {x: 25, y: -4.799999}
+  m_SizeDelta: {x: -98, y: -9.599998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &56994744
 MonoBehaviour:
@@ -1106,19 +1123,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 37
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 37
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Ana Men\xFC"
+    m_LineSpacing: 1
+  m_Text: "ANA MEN\xDC"
 --- !u!222 &56994746
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1127,6 +1144,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 56994742}
   m_CullTransparentMesh: 1
+--- !u!114 &56994747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 56994742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.3019608, g: 0.23941177, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &57959329
 GameObject:
   m_ObjectHideFlags: 0
@@ -1348,6 +1380,7 @@ GameObject:
   - component: {fileID: 66625513}
   - component: {fileID: 66625512}
   - component: {fileID: 66625511}
+  - component: {fileID: 66625515}
   m_Layer: 0
   m_Name: "Ba\u015Fla!Butonu"
   m_TagString: Untagged
@@ -1388,6 +1421,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &66625512
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1410,10 +1444,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1457,14 +1491,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1473,7 +1507,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.28
 --- !u!222 &66625514
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1482,6 +1516,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 66625509}
   m_CullTransparentMesh: 1
+--- !u!114 &66625515
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 66625509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &77762195
 GameObject:
   m_ObjectHideFlags: 0
@@ -2401,6 +2450,7 @@ GameObject:
   - component: {fileID: 152305830}
   - component: {fileID: 152305829}
   - component: {fileID: 152305828}
+  - component: {fileID: 152305832}
   m_Layer: 0
   m_Name: GeriButonu
   m_TagString: Untagged
@@ -2441,6 +2491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &152305829
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2463,10 +2514,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -2510,14 +2561,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.54901963, g: 0.43529412, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2526,7 +2577,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.6
 --- !u!222 &152305831
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2535,6 +2586,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 152305826}
   m_CullTransparentMesh: 1
+--- !u!114 &152305832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 152305826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &161461585
 GameObject:
   m_ObjectHideFlags: 0
@@ -2661,7 +2727,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 25.5, y: 4}
+  m_AnchoredPosition: {x: 27.199997, y: 3}
   m_SizeDelta: {x: 40.8, y: 40.8}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &164997231
@@ -2808,6 +2874,7 @@ GameObject:
   - component: {fileID: 177561428}
   - component: {fileID: 177561427}
   - component: {fileID: 177561426}
+  - component: {fileID: 177561429}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -2831,8 +2898,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &177561426
 MonoBehaviour:
@@ -2870,19 +2937,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 40
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Ses: A\xE7\u0131k"
+    m_LineSpacing: 1
+  m_Text: "SES: A\xC7IK"
 --- !u!222 &177561428
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2891,6 +2958,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 177561424}
   m_CullTransparentMesh: 1
+--- !u!114 &177561429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 177561424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.101372555, g: 0.36235297, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &187936970
 GameObject:
   m_ObjectHideFlags: 0
@@ -3160,8 +3242,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 21, y: 4}
-  m_SizeDelta: {x: 33.6, y: 33.6}
+  m_AnchoredPosition: {x: 23.68, y: 3}
+  m_SizeDelta: {x: 35.52, y: 35.52}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &226514425
 MonoBehaviour:
@@ -3308,6 +3390,7 @@ GameObject:
   - component: {fileID: 242153842}
   - component: {fileID: 242153841}
   - component: {fileID: 242153840}
+  - component: {fileID: 242153844}
   m_Layer: 0
   m_Name: GeriButonu
   m_TagString: Untagged
@@ -3348,6 +3431,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &242153841
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3370,10 +3454,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -3417,14 +3501,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.54901963, g: 0.43529412, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3433,7 +3517,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.6
 --- !u!222 &242153843
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3442,6 +3526,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 242153838}
   m_CullTransparentMesh: 1
+--- !u!114 &242153844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 242153838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &249312997
 GameObject:
   m_ObjectHideFlags: 0
@@ -3784,6 +3883,7 @@ GameObject:
   - component: {fileID: 272019002}
   - component: {fileID: 272019001}
   - component: {fileID: 272019000}
+  - component: {fileID: 272019004}
   m_Layer: 0
   m_Name: "Liderli\u011Fe KaydetButonu"
   m_TagString: Untagged
@@ -3809,8 +3909,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 300, y: -265}
-  m_SizeDelta: {x: 400, y: 85}
+  m_AnchoredPosition: {x: 310, y: -265}
+  m_SizeDelta: {x: 430, y: 85}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &272019000
 MonoBehaviour:
@@ -3824,6 +3924,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &272019001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3846,10 +3947,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -3893,14 +3994,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.5686275, b: 0.8352941, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3909,7 +4010,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.5058824
 --- !u!222 &272019003
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3918,6 +4019,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 272018998}
   m_CullTransparentMesh: 1
+--- !u!114 &272019004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 272018998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &277318107
 GameObject:
   m_ObjectHideFlags: 0
@@ -3973,6 +4089,7 @@ GameObject:
   - component: {fileID: 282669962}
   - component: {fileID: 282669961}
   - component: {fileID: 282669960}
+  - component: {fileID: 282669963}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -3996,8 +4113,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.199997, y: 4}
-  m_SizeDelta: {x: -56.399998, y: -8}
+  m_AnchoredPosition: {x: 25, y: -4.799999}
+  m_SizeDelta: {x: -98, y: -9.599998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &282669960
 MonoBehaviour:
@@ -4035,19 +4152,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 37
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 37
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Geri
+    m_LineSpacing: 1
+  m_Text: "GER\u0130"
 --- !u!222 &282669962
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4056,6 +4173,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 282669958}
   m_CullTransparentMesh: 1
+--- !u!114 &282669963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 282669958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.3019608, g: 0.23941177, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &287074871
 GameObject:
   m_ObjectHideFlags: 0
@@ -4682,6 +4814,7 @@ GameObject:
   - component: {fileID: 317750669}
   - component: {fileID: 317750668}
   - component: {fileID: 317750667}
+  - component: {fileID: 317750670}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -4705,8 +4838,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &317750667
 MonoBehaviour:
@@ -4744,19 +4877,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 40
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Ana Men\xFC"
+    m_LineSpacing: 1
+  m_Text: "ANA MEN\xDC"
 --- !u!222 &317750669
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4765,6 +4898,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 317750665}
   m_CullTransparentMesh: 1
+--- !u!114 &317750670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 317750665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.3019608, g: 0.23941177, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &320346059
 GameObject:
   m_ObjectHideFlags: 0
@@ -4777,6 +4925,7 @@ GameObject:
   - component: {fileID: 320346063}
   - component: {fileID: 320346062}
   - component: {fileID: 320346061}
+  - component: {fileID: 320346064}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -4800,8 +4949,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 24.300003, y: 4}
-  m_SizeDelta: {x: -48.6, y: -8}
+  m_AnchoredPosition: {x: 23.5, y: -4.4399986}
+  m_SizeDelta: {x: -91.399994, y: -8.88}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &320346061
 MonoBehaviour:
@@ -4839,19 +4988,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
     m_FontSize: 34
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 34
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Oyna
+    m_LineSpacing: 1
+  m_Text: OYNA
 --- !u!222 &320346063
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -4860,6 +5009,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 320346059}
   m_CullTransparentMesh: 1
+--- !u!114 &320346064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320346059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &321760588
 GameObject:
   m_ObjectHideFlags: 0
@@ -5576,7 +5740,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &378085041
@@ -6141,7 +6305,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 33, y: 4}
+  m_AnchoredPosition: {x: 35.200012, y: 3}
   m_SizeDelta: {x: 52.8, y: 52.8}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &396039365
@@ -6671,6 +6835,7 @@ GameObject:
   - component: {fileID: 452855614}
   - component: {fileID: 452855613}
   - component: {fileID: 452855612}
+  - component: {fileID: 452855615}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -6694,8 +6859,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &452855612
 MonoBehaviour:
@@ -6733,19 +6898,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 36
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Liderlik
+    m_LineSpacing: 1
+  m_Text: "L\u0130DERL\u0130K"
 --- !u!222 &452855614
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6754,6 +6919,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 452855610}
   m_CullTransparentMesh: 1
+--- !u!114 &452855615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 452855610}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.101372555, g: 0.36235297, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &454891991
 GameObject:
   m_ObjectHideFlags: 0
@@ -7074,6 +7254,7 @@ GameObject:
   - component: {fileID: 498609529}
   - component: {fileID: 498609528}
   - component: {fileID: 498609527}
+  - component: {fileID: 498609531}
   m_Layer: 0
   m_Name: TekrarButonu
   m_TagString: Untagged
@@ -7114,6 +7295,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &498609528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7136,10 +7318,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -7183,14 +7365,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.5686275, b: 0.8352941, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7199,7 +7381,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &498609530
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -7208,6 +7390,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 498609525}
   m_CullTransparentMesh: 1
+--- !u!114 &498609531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 498609525}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &510127097
 GameObject:
   m_ObjectHideFlags: 0
@@ -7854,6 +8051,7 @@ GameObject:
   - component: {fileID: 573458029}
   - component: {fileID: 573458031}
   - component: {fileID: 573458028}
+  - component: {fileID: 573458032}
   m_Layer: 0
   m_Name: OynaButonu
   m_TagString: Untagged
@@ -7879,8 +8077,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -175}
-  m_SizeDelta: {x: 260, y: 70}
+  m_AnchoredPosition: {x: 0, y: -172}
+  m_SizeDelta: {x: 280, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &573458028
 MonoBehaviour:
@@ -7894,6 +8092,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &573458029
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7907,14 +8106,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7923,7 +8122,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.7297298
 --- !u!222 &573458030
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -7954,10 +8153,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -7988,6 +8187,21 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &573458032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 573458026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &575201929
 GameObject:
   m_ObjectHideFlags: 0
@@ -8091,6 +8305,7 @@ GameObject:
   - component: {fileID: 589577821}
   - component: {fileID: 589577820}
   - component: {fileID: 589577819}
+  - component: {fileID: 589577822}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -8114,8 +8329,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &589577819
 MonoBehaviour:
@@ -8153,19 +8368,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 36
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "B\xF6l\xFCm Se\xE7"
+    m_LineSpacing: 1
+  m_Text: "B\xD6L\xDCM SE\xC7"
 --- !u!222 &589577821
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -8174,6 +8389,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 589577817}
   m_CullTransparentMesh: 1
+--- !u!114 &589577822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 589577817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.23941177, b: 0.35588238, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &589727111
 GameObject:
   m_ObjectHideFlags: 0
@@ -8715,7 +8945,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 30, y: 4}
+  m_AnchoredPosition: {x: 32, y: 3}
   m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &633998492
@@ -9493,7 +9723,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 30, y: 4}
+  m_AnchoredPosition: {x: 32, y: 3}
   m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &751743583
@@ -9979,6 +10209,7 @@ GameObject:
   - component: {fileID: 779747554}
   - component: {fileID: 779747553}
   - component: {fileID: 779747552}
+  - component: {fileID: 779747555}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -10002,8 +10233,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.199997, y: 4}
-  m_SizeDelta: {x: -56.399998, y: -8}
+  m_AnchoredPosition: {x: 25, y: -4.799999}
+  m_SizeDelta: {x: -98, y: -9.599998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &779747552
 MonoBehaviour:
@@ -10041,19 +10272,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 37
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 37
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Tekrar Oyna
+    m_LineSpacing: 1
+  m_Text: TEKRAR OYNA
 --- !u!222 &779747554
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10062,6 +10293,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 779747550}
   m_CullTransparentMesh: 1
+--- !u!114 &779747555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 779747550}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &798553438
 GameObject:
   m_ObjectHideFlags: 0
@@ -10402,6 +10648,7 @@ GameObject:
   - component: {fileID: 829441503}
   - component: {fileID: 829441502}
   - component: {fileID: 829441501}
+  - component: {fileID: 829441504}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -10425,8 +10672,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 24.300003, y: 4}
-  m_SizeDelta: {x: -48.6, y: -8}
+  m_AnchoredPosition: {x: 23.5, y: -4.4399986}
+  m_SizeDelta: {x: -91.399994, y: -8.88}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &829441501
 MonoBehaviour:
@@ -10464,19 +10711,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
     m_FontSize: 34
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 34
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Oyna
+    m_LineSpacing: 1
+  m_Text: OYNA
 --- !u!222 &829441503
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10485,6 +10732,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 829441499}
   m_CullTransparentMesh: 1
+--- !u!114 &829441504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 829441499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -10569,7 +10831,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &844218474
@@ -11017,6 +11279,7 @@ GameObject:
   - component: {fileID: 886474917}
   - component: {fileID: 886474916}
   - component: {fileID: 886474915}
+  - component: {fileID: 886474918}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -11040,8 +11303,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &886474915
 MonoBehaviour:
@@ -11079,19 +11342,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 36
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Tekrar
+    m_LineSpacing: 1
+  m_Text: TEKRAR
 --- !u!222 &886474917
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -11100,6 +11363,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 886474913}
   m_CullTransparentMesh: 1
+--- !u!114 &886474918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 886474913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.101372555, g: 0.36235297, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &889629139
 GameObject:
   m_ObjectHideFlags: 0
@@ -11135,7 +11413,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 24, y: 4}
+  m_AnchoredPosition: {x: 25.599998, y: 3}
   m_SizeDelta: {x: 38.399998, y: 38.399998}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &889629141
@@ -11204,6 +11482,7 @@ GameObject:
   - component: {fileID: 890140158}
   - component: {fileID: 890140157}
   - component: {fileID: 890140156}
+  - component: {fileID: 890140160}
   m_Layer: 0
   m_Name: DuraklatButonu
   m_TagString: Untagged
@@ -11243,6 +11522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &890140157
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11265,10 +11545,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -11312,14 +11592,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 65d8c79a1728bb94e916d3961ab79917, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -11337,6 +11617,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 890140154}
   m_CullTransparentMesh: 1
+--- !u!114 &890140160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 890140154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &898979369
 GameObject:
   m_ObjectHideFlags: 0
@@ -11753,6 +12048,7 @@ GameObject:
   - component: {fileID: 935944037}
   - component: {fileID: 935944036}
   - component: {fileID: 935944035}
+  - component: {fileID: 935944039}
   m_Layer: 0
   m_Name: Tekrar OynaButonu
   m_TagString: Untagged
@@ -11778,8 +12074,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 170, y: -400}
-  m_SizeDelta: {x: 300, y: 80}
+  m_AnchoredPosition: {x: 185, y: -400}
+  m_SizeDelta: {x: 340, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &935944035
 MonoBehaviour:
@@ -11793,6 +12089,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &935944036
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11815,10 +12112,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -11862,14 +12159,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -11878,7 +12175,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.6
 --- !u!222 &935944038
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -11887,6 +12184,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 935944033}
   m_CullTransparentMesh: 1
+--- !u!114 &935944039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 935944033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &971086296
 GameObject:
   m_ObjectHideFlags: 0
@@ -11900,6 +12212,7 @@ GameObject:
   - component: {fileID: 971086300}
   - component: {fileID: 971086299}
   - component: {fileID: 971086298}
+  - component: {fileID: 971086302}
   m_Layer: 0
   m_Name: "B\xF6l\xFCm Se\xE7Butonu"
   m_TagString: Untagged
@@ -11940,6 +12253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &971086299
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11962,10 +12276,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -12009,14 +12323,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.43529412, b: 0.64705884, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12025,7 +12339,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &971086301
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12034,6 +12348,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 971086296}
   m_CullTransparentMesh: 1
+--- !u!114 &971086302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 971086296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &987664631
 GameObject:
   m_ObjectHideFlags: 0
@@ -12155,6 +12484,7 @@ GameObject:
   - component: {fileID: 989858375}
   - component: {fileID: 989858374}
   - component: {fileID: 989858373}
+  - component: {fileID: 989858377}
   m_Layer: 0
   m_Name: Devam EtButonu
   m_TagString: Untagged
@@ -12195,6 +12525,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &989858374
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12217,10 +12548,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -12264,14 +12595,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12280,7 +12611,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &989858376
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12289,6 +12620,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 989858371}
   m_CullTransparentMesh: 1
+--- !u!114 &989858377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 989858371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &999036454
 GameObject:
   m_ObjectHideFlags: 0
@@ -12302,6 +12648,7 @@ GameObject:
   - component: {fileID: 999036457}
   - component: {fileID: 999036459}
   - component: {fileID: 999036456}
+  - component: {fileID: 999036460}
   m_Layer: 0
   m_Name: OynaButonu
   m_TagString: Untagged
@@ -12327,8 +12674,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -175}
-  m_SizeDelta: {x: 260, y: 70}
+  m_AnchoredPosition: {x: 0, y: -172}
+  m_SizeDelta: {x: 280, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &999036456
 MonoBehaviour:
@@ -12342,6 +12689,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &999036457
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12355,14 +12703,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -12371,7 +12719,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.7297298
 --- !u!222 &999036458
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12402,10 +12750,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -12436,6 +12784,21 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &999036460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 999036454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1007118431
 GameObject:
   m_ObjectHideFlags: 0
@@ -12814,6 +13177,7 @@ GameObject:
   - component: {fileID: 1024939152}
   - component: {fileID: 1024939151}
   - component: {fileID: 1024939150}
+  - component: {fileID: 1024939153}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -12837,8 +13201,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 24.300003, y: 4}
-  m_SizeDelta: {x: -48.6, y: -8}
+  m_AnchoredPosition: {x: 23.5, y: -4.4399986}
+  m_SizeDelta: {x: -91.399994, y: -8.88}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1024939150
 MonoBehaviour:
@@ -12876,19 +13240,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
     m_FontSize: 34
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 34
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Oyna
+    m_LineSpacing: 1
+  m_Text: OYNA
 --- !u!222 &1024939152
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -12897,6 +13261,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1024939148}
   m_CullTransparentMesh: 1
+--- !u!114 &1024939153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1024939148}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1030978263
 GameObject:
   m_ObjectHideFlags: 0
@@ -13102,6 +13481,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0.035
 --- !u!114 &1043764166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13124,10 +13504,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -13171,14 +13551,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13187,7 +13567,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.1636363
 --- !u!222 &1043764168
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -13205,11 +13585,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 1043764163}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61cf06e4e1a449a4c86e87c08e4193fd, type: 3}
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Nabiz
-  oran: 0.05
-  hiz: 3
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1044169687
 GameObject:
   m_ObjectHideFlags: 0
@@ -13455,6 +13836,7 @@ GameObject:
   - component: {fileID: 1055714478}
   - component: {fileID: 1055714477}
   - component: {fileID: 1055714476}
+  - component: {fileID: 1055714480}
   m_Layer: 0
   m_Name: "B\xF6l\xFCm Se\xE7Butonu"
   m_TagString: Untagged
@@ -13480,8 +13862,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -330, y: -120}
-  m_SizeDelta: {x: 300, y: 90}
+  m_AnchoredPosition: {x: -360, y: -120}
+  m_SizeDelta: {x: 330, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1055714476
 MonoBehaviour:
@@ -13495,6 +13877,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1055714477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13517,10 +13900,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -13564,14 +13947,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.5686275, b: 0.8352941, a: 1}
+  m_Color: {r: 1, g: 0.43529412, b: 0.64705884, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -13580,7 +13963,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &1055714479
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -13589,6 +13972,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1055714474}
   m_CullTransparentMesh: 1
+--- !u!114 &1055714480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1055714474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1056226359
 GameObject:
   m_ObjectHideFlags: 0
@@ -13924,6 +14322,7 @@ GameObject:
   - component: {fileID: 1079530082}
   - component: {fileID: 1079530081}
   - component: {fileID: 1079530080}
+  - component: {fileID: 1079530084}
   m_Layer: 0
   m_Name: "Ana Men\xFCButonu"
   m_TagString: Untagged
@@ -13964,6 +14363,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1079530081
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13986,10 +14386,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -14033,14 +14433,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.54901963, g: 0.43529412, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14049,7 +14449,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &1079530083
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -14058,6 +14458,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1079530078}
   m_CullTransparentMesh: 1
+--- !u!114 &1079530084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1079530078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1086652191
 GameObject:
   m_ObjectHideFlags: 0
@@ -14427,6 +14842,7 @@ GameObject:
   - component: {fileID: 1105812240}
   - component: {fileID: 1105812239}
   - component: {fileID: 1105812238}
+  - component: {fileID: 1105812243}
   m_Layer: 0
   m_Name: "Sonraki B\xF6l\xFCmButonu"
   m_TagString: Untagged
@@ -14446,6 +14862,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1105812239
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14468,10 +14885,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -14515,14 +14932,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -14531,7 +14948,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.28
 --- !u!222 &1105812241
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -14561,6 +14978,21 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -228}
   m_SizeDelta: {x: 420, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1105812243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1105812237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1111058555
 GameObject:
   m_ObjectHideFlags: 0
@@ -15003,7 +15435,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1137724178
@@ -15305,6 +15737,7 @@ GameObject:
   - component: {fileID: 1168556551}
   - component: {fileID: 1168556550}
   - component: {fileID: 1168556549}
+  - component: {fileID: 1168556553}
   m_Layer: 0
   m_Name: "Ana Men\xFCButonu"
   m_TagString: Untagged
@@ -15330,8 +15763,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 170, y: -390}
-  m_SizeDelta: {x: 300, y: 80}
+  m_AnchoredPosition: {x: 185, y: -390}
+  m_SizeDelta: {x: 340, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1168556549
 MonoBehaviour:
@@ -15345,6 +15778,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1168556550
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15367,10 +15801,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -15414,14 +15848,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.54901963, g: 0.43529412, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -15430,7 +15864,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.6
 --- !u!222 &1168556552
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -15439,6 +15873,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1168556547}
   m_CullTransparentMesh: 1
+--- !u!114 &1168556553
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168556547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1170572539
 GameObject:
   m_ObjectHideFlags: 0
@@ -15474,7 +15923,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 24, y: 4}
+  m_AnchoredPosition: {x: 25.599998, y: 3}
   m_SizeDelta: {x: 38.399998, y: 38.399998}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1170572541
@@ -15617,6 +16066,7 @@ GameObject:
   - component: {fileID: 1174528414}
   - component: {fileID: 1174528413}
   - component: {fileID: 1174528412}
+  - component: {fileID: 1174528415}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -15640,8 +16090,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1174528412
 MonoBehaviour:
@@ -15679,19 +16129,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 36
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 40
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 16
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Rozetlerim
+    m_LineSpacing: 1
+  m_Text: "ROZETLER\u0130M"
 --- !u!222 &1174528414
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -15700,6 +16150,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1174528410}
   m_CullTransparentMesh: 1
+--- !u!114 &1174528415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174528410}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.097058825, g: 0.40980393, b: 0.26313725, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1189682677
 GameObject:
   m_ObjectHideFlags: 0
@@ -15962,6 +16427,7 @@ GameObject:
   - component: {fileID: 1209992525}
   - component: {fileID: 1209992524}
   - component: {fileID: 1209992523}
+  - component: {fileID: 1209992526}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -15985,8 +16451,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.199997, y: 4}
-  m_SizeDelta: {x: -56.399998, y: -8}
+  m_AnchoredPosition: {x: 25, y: -4.799999}
+  m_SizeDelta: {x: -98, y: -9.599998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1209992523
 MonoBehaviour:
@@ -16024,19 +16490,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 37
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 37
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Tekrar Oyna
+    m_LineSpacing: 1
+  m_Text: TEKRAR OYNA
 --- !u!222 &1209992525
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -16045,6 +16511,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1209992521}
   m_CullTransparentMesh: 1
+--- !u!114 &1209992526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1209992521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1221002558
 GameObject:
   m_ObjectHideFlags: 0
@@ -16059,6 +16540,7 @@ GameObject:
   - component: {fileID: 1221002562}
   - component: {fileID: 1221002561}
   - component: {fileID: 1221002560}
+  - component: {fileID: 1221002565}
   m_Layer: 0
   m_Name: SesButonu
   m_TagString: Untagged
@@ -16114,6 +16596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1221002562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16136,10 +16619,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -16183,14 +16666,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 65d8c79a1728bb94e916d3961ab79917, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -16208,6 +16691,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1221002558}
   m_CullTransparentMesh: 1
+--- !u!114 &1221002565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1221002558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1223830127
 GameObject:
   m_ObjectHideFlags: 0
@@ -17144,6 +17642,7 @@ GameObject:
   - component: {fileID: 1306911876}
   - component: {fileID: 1306911875}
   - component: {fileID: 1306911874}
+  - component: {fileID: 1306911878}
   m_Layer: 0
   m_Name: Tekrar OynaButonu
   m_TagString: Untagged
@@ -17169,8 +17668,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -170, y: -390}
-  m_SizeDelta: {x: 300, y: 80}
+  m_AnchoredPosition: {x: -185, y: -390}
+  m_SizeDelta: {x: 340, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1306911874
 MonoBehaviour:
@@ -17184,6 +17683,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1306911875
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17206,10 +17706,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -17253,14 +17753,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -17269,7 +17769,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.6
 --- !u!222 &1306911877
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -17278,6 +17778,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1306911872}
   m_CullTransparentMesh: 1
+--- !u!114 &1306911878
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1306911872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1311432720
 GameObject:
   m_ObjectHideFlags: 0
@@ -17290,6 +17805,7 @@ GameObject:
   - component: {fileID: 1311432724}
   - component: {fileID: 1311432723}
   - component: {fileID: 1311432722}
+  - component: {fileID: 1311432725}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -17313,8 +17829,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1311432722
 MonoBehaviour:
@@ -17352,19 +17868,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 36
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "B\xF6l\xFCm Se\xE7"
+    m_LineSpacing: 1
+  m_Text: "B\xD6L\xDCM SE\xC7"
 --- !u!222 &1311432724
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -17373,6 +17889,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1311432720}
   m_CullTransparentMesh: 1
+--- !u!114 &1311432725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311432720}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.23941177, b: 0.35588238, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1322723389
 GameObject:
   m_ObjectHideFlags: 0
@@ -17446,7 +17977,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1330896522
@@ -17743,6 +18274,7 @@ GameObject:
   - component: {fileID: 1354486987}
   - component: {fileID: 1354486986}
   - component: {fileID: 1354486985}
+  - component: {fileID: 1354486988}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -17766,8 +18298,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 28.199997, y: 4}
-  m_SizeDelta: {x: -56.399998, y: -8}
+  m_AnchoredPosition: {x: 25, y: -4.799999}
+  m_SizeDelta: {x: -98, y: -9.599998}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1354486985
 MonoBehaviour:
@@ -17805,19 +18337,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 37
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 37
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Geri
+    m_LineSpacing: 1
+  m_Text: "GER\u0130"
 --- !u!222 &1354486987
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -17826,6 +18358,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1354486983}
   m_CullTransparentMesh: 1
+--- !u!114 &1354486988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1354486983}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.3019608, g: 0.23941177, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1355391892
 GameObject:
   m_ObjectHideFlags: 0
@@ -17839,6 +18386,7 @@ GameObject:
   - component: {fileID: 1355391896}
   - component: {fileID: 1355391895}
   - component: {fileID: 1355391894}
+  - component: {fileID: 1355391898}
   m_Layer: 0
   m_Name: RozetlerimButonu
   m_TagString: Untagged
@@ -17864,8 +18412,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 330, y: -120}
-  m_SizeDelta: {x: 300, y: 90}
+  m_AnchoredPosition: {x: 360, y: -120}
+  m_SizeDelta: {x: 330, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1355391894
 MonoBehaviour:
@@ -17879,6 +18427,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1355391895
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17901,10 +18450,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -17948,14 +18497,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.6392157, b: 0.39607844, a: 1}
+  m_Color: {r: 0.1764706, g: 0.74509805, b: 0.47843137, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -17964,7 +18513,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &1355391897
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -17973,6 +18522,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1355391892}
   m_CullTransparentMesh: 1
+--- !u!114 &1355391898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1355391892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1356177872
 GameObject:
   m_ObjectHideFlags: 0
@@ -18182,7 +18746,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1366897259
@@ -18511,7 +19075,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 30, y: 4}
+  m_AnchoredPosition: {x: 32, y: 3}
   m_SizeDelta: {x: 48, y: 48}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1408413862
@@ -18737,6 +19301,7 @@ GameObject:
   - component: {fileID: 1421999006}
   - component: {fileID: 1421999005}
   - component: {fileID: 1421999004}
+  - component: {fileID: 1421999007}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -18760,8 +19325,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 39.899994, y: 4}
-  m_SizeDelta: {x: -79.8, y: -8}
+  m_AnchoredPosition: {x: 32.5, y: -6.5999985}
+  m_SizeDelta: {x: -131, y: -13.199999}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1421999004
 MonoBehaviour:
@@ -18799,19 +19364,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 46
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 45
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 16
     m_MaxSize: 46
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Ma\u011Faza Turuna Ba\u015Fla"
+    m_LineSpacing: 1
+  m_Text: "MA\u011EAZA TURUNA BA\u015ELA"
 --- !u!222 &1421999006
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -18820,6 +19385,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1421999002}
   m_CullTransparentMesh: 1
+--- !u!114 &1421999007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1421999002}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1423823284
 GameObject:
   m_ObjectHideFlags: 0
@@ -19033,7 +19613,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 0a3c189e827d64f4f83590a74e3b53d4, type: 3}
-    m_FontSize: 22
+    m_FontSize: 28
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
@@ -19044,8 +19624,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1.1
-  m_Text: "\xD6\u011Frenci projesi - e\u011Fitim ama\xE7l\u0131d\u0131r. ebebek logosu
-    ve markas\u0131 ebebek'e aittir. Kuponlar temsilidir."
+  m_Text: "Nisanur \xD6zayaz  -  2506127007  -  Oyunla\u015Ft\u0131rma Final Projesi"
 --- !u!222 &1425560781
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -19066,6 +19645,7 @@ GameObject:
   - component: {fileID: 1438380489}
   - component: {fileID: 1438380488}
   - component: {fileID: 1438380487}
+  - component: {fileID: 1438380490}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -19089,8 +19669,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1438380487
 MonoBehaviour:
@@ -19128,19 +19708,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 40
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: Devam Et
+    m_LineSpacing: 1
+  m_Text: DEVAM ET
 --- !u!222 &1438380489
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -19149,6 +19729,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1438380485}
   m_CullTransparentMesh: 1
+--- !u!114 &1438380490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438380485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1439966642
 GameObject:
   m_ObjectHideFlags: 0
@@ -19738,6 +20333,7 @@ GameObject:
   - component: {fileID: 1475939321}
   - component: {fileID: 1475939320}
   - component: {fileID: 1475939322}
+  - component: {fileID: 1475939325}
   m_Layer: 0
   m_Name: OynaButonu
   m_TagString: Untagged
@@ -19767,10 +20363,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -19814,14 +20410,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -19830,7 +20426,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.7297298
 --- !u!114 &1475939322
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19843,6 +20439,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!222 &1475939323
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -19869,9 +20466,24 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -175}
-  m_SizeDelta: {x: 260, y: 70}
+  m_AnchoredPosition: {x: 0, y: -172}
+  m_SizeDelta: {x: 280, y: 74}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1475939325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475939319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1477740667
 GameObject:
   m_ObjectHideFlags: 0
@@ -19956,7 +20568,7 @@ MonoBehaviour:
   isimKutusu: {fileID: 882901759}
   liderlik: {fileID: 1693848868}
   konfeti: {fileID: 86027962}
-  turuncu: {r: 1, g: 0.5411765, b: 0, a: 1}
+  turuncu: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   yesil: {r: 0, g: 0.6392157, b: 0.39607844, a: 1}
   gri: {r: 0.75, g: 0.75, b: 0.75, a: 1}
 --- !u!4 &1477740669
@@ -20397,7 +21009,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1532655751
@@ -20563,7 +21175,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1557790521
@@ -20654,7 +21266,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 24, y: 4}
+  m_AnchoredPosition: {x: 25.600006, y: 3}
   m_SizeDelta: {x: 38.399998, y: 38.399998}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1566307225
@@ -21453,7 +22065,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1664502374
@@ -21600,6 +22212,7 @@ GameObject:
   - component: {fileID: 1673416081}
   - component: {fileID: 1673416080}
   - component: {fileID: 1673416079}
+  - component: {fileID: 1673416082}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -21623,8 +22236,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 36, y: 4}
-  m_SizeDelta: {x: -72, y: -8}
+  m_AnchoredPosition: {x: 30, y: -6}
+  m_SizeDelta: {x: -120, y: -12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1673416079
 MonoBehaviour:
@@ -21662,19 +22275,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 42
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 16
     m_MaxSize: 42
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Sonu\xE7lar\u0131 G\xF6r"
+    m_LineSpacing: 1
+  m_Text: "SONU\xC7LARI G\xD6R"
 --- !u!222 &1673416081
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -21683,6 +22296,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1673416077}
   m_CullTransparentMesh: 1
+--- !u!114 &1673416082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1673416077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1676922513
 GameObject:
   m_ObjectHideFlags: 0
@@ -21695,6 +22323,7 @@ GameObject:
   - component: {fileID: 1676922517}
   - component: {fileID: 1676922516}
   - component: {fileID: 1676922515}
+  - component: {fileID: 1676922518}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -21718,8 +22347,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 30.149994, y: 4}
-  m_SizeDelta: {x: -60.3, y: -8}
+  m_AnchoredPosition: {x: 26.25, y: -5.0999985}
+  m_SizeDelta: {x: -103.5, y: -10.199999}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1676922515
 MonoBehaviour:
@@ -21757,19 +22386,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 34
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 39
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 39
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Liderli\u011Fe Kaydet"
+    m_LineSpacing: 1
+  m_Text: "L\u0130DERL\u0130\u011EE KAYDET"
 --- !u!222 &1676922517
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -21778,6 +22407,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1676922513}
   m_CullTransparentMesh: 1
+--- !u!114 &1676922518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1676922513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.101372555, g: 0.36235297, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1684445588
 GameObject:
   m_ObjectHideFlags: 0
@@ -22119,7 +22763,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 24, y: 4}
+  m_AnchoredPosition: {x: 25.600006, y: 3}
   m_SizeDelta: {x: 38.399998, y: 38.399998}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1694272871
@@ -22425,6 +23069,7 @@ GameObject:
   - component: {fileID: 1714490521}
   - component: {fileID: 1714490520}
   - component: {fileID: 1714490519}
+  - component: {fileID: 1714490524}
   m_Layer: 0
   m_Name: SesButonu
   m_TagString: Untagged
@@ -22481,6 +23126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1714490521
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22503,10 +23149,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -22550,14 +23196,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.5686275, b: 0.8352941, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22566,7 +23212,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &1714490523
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -22575,6 +23221,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1714490517}
   m_CullTransparentMesh: 1
+--- !u!114 &1714490524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1714490517}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1722877699
 GameObject:
   m_ObjectHideFlags: 0
@@ -22900,6 +23561,7 @@ GameObject:
   - component: {fileID: 1744227658}
   - component: {fileID: 1744227657}
   - component: {fileID: 1744227656}
+  - component: {fileID: 1744227661}
   m_Layer: 0
   m_Name: "Sonu\xE7lar\u0131 G\xF6rButonu"
   m_TagString: Untagged
@@ -22919,6 +23581,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1744227657
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22941,10 +23604,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -22988,14 +23651,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.5411765, b: 0, a: 1}
+  m_Color: {r: 1, g: 0.5882353, b: 0.101960786, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23004,7 +23667,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.28
 --- !u!222 &1744227659
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -23034,6 +23697,21 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -228}
   m_SizeDelta: {x: 420, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1744227661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744227655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1751511864
 GameObject:
   m_ObjectHideFlags: 0
@@ -23222,6 +23900,7 @@ GameObject:
   - component: {fileID: 1793073074}
   - component: {fileID: 1793073073}
   - component: {fileID: 1793073072}
+  - component: {fileID: 1793073076}
   m_Layer: 0
   m_Name: LiderlikButonu
   m_TagString: Untagged
@@ -23248,7 +23927,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -120}
-  m_SizeDelta: {x: 300, y: 90}
+  m_SizeDelta: {x: 330, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1793073072
 MonoBehaviour:
@@ -23262,6 +23941,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1793073073
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23284,10 +23964,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -23331,14 +24011,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.5686275, b: 0.8352941, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -23347,7 +24027,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &1793073075
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -23356,6 +24036,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1793073070}
   m_CullTransparentMesh: 1
+--- !u!114 &1793073076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1793073070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1803938471
 GameObject:
   m_ObjectHideFlags: 0
@@ -24061,7 +24756,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 27, y: 4}
+  m_AnchoredPosition: {x: 28.800003, y: 3}
   m_SizeDelta: {x: 43.2, y: 43.2}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1849561420
@@ -24285,6 +24980,7 @@ GameObject:
   - component: {fileID: 1868636238}
   - component: {fileID: 1868636237}
   - component: {fileID: 1868636236}
+  - component: {fileID: 1868636239}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -24308,8 +25004,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 36, y: 4}
-  m_SizeDelta: {x: -72, y: -8}
+  m_AnchoredPosition: {x: 30, y: -6}
+  m_SizeDelta: {x: -120, y: -12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1868636236
 MonoBehaviour:
@@ -24347,19 +25043,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
     m_FontSize: 46
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 16
     m_MaxSize: 46
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Ba\u015Fla!"
+    m_LineSpacing: 1
+  m_Text: "BA\u015ELA!"
 --- !u!222 &1868636238
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -24368,6 +25064,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1868636234}
   m_CullTransparentMesh: 1
+--- !u!114 &1868636239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868636234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1874292417
 GameObject:
   m_ObjectHideFlags: 0
@@ -24557,8 +25268,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 21, y: 4}
-  m_SizeDelta: {x: 33.6, y: 33.6}
+  m_AnchoredPosition: {x: 23.68, y: 3}
+  m_SizeDelta: {x: 35.52, y: 35.52}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1876341841
 MonoBehaviour:
@@ -24915,6 +25626,7 @@ GameObject:
   - component: {fileID: 1912897658}
   - component: {fileID: 1912897657}
   - component: {fileID: 1912897656}
+  - component: {fileID: 1912897659}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -24938,8 +25650,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 36, y: 4}
-  m_SizeDelta: {x: -72, y: -8}
+  m_AnchoredPosition: {x: 30, y: -6}
+  m_SizeDelta: {x: -120, y: -12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1912897656
 MonoBehaviour:
@@ -24977,19 +25689,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 42
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 40
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
+    m_MinSize: 16
     m_MaxSize: 42
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Sonraki B\xF6l\xFCm"
+    m_LineSpacing: 1
+  m_Text: "SONRAK\u0130 B\xD6L\xDCM"
 --- !u!222 &1912897658
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -24998,6 +25710,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1912897654}
   m_CullTransparentMesh: 1
+--- !u!114 &1912897659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1912897654}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.55, g: 0.32352942, b: 0.056078434, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1917714021
 GameObject:
   m_ObjectHideFlags: 0
@@ -25461,6 +26188,7 @@ GameObject:
   - component: {fileID: 1970561000}
   - component: {fileID: 1970560999}
   - component: {fileID: 1970560998}
+  - component: {fileID: 1970561002}
   m_Layer: 0
   m_Name: "Yeniden Ba\u015FlaButonu"
   m_TagString: Untagged
@@ -25501,6 +26229,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &1970560999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25523,10 +26252,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -25570,14 +26299,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.5686275, b: 0.8352941, a: 1}
+  m_Color: {r: 0.18431373, g: 0.65882355, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -25586,7 +26315,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.4222223
 --- !u!222 &1970561001
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -25595,6 +26324,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1970560996}
   m_CullTransparentMesh: 1
+--- !u!114 &1970561002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1970560996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &1976148398
 GameObject:
   m_ObjectHideFlags: 0
@@ -25630,7 +26374,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 24, y: 4}
+  m_AnchoredPosition: {x: 25.600006, y: 3}
   m_SizeDelta: {x: 38.399998, y: 38.399998}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1976148400
@@ -25796,7 +26540,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 24, y: 4}
+  m_AnchoredPosition: {x: 25.600006, y: 3}
   m_SizeDelta: {x: 38.399998, y: 38.399998}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &2000957344
@@ -26148,6 +26892,7 @@ GameObject:
   - component: {fileID: 2008820211}
   - component: {fileID: 2008820210}
   - component: {fileID: 2008820209}
+  - component: {fileID: 2008820212}
   m_Layer: 0
   m_Name: Yazi
   m_TagString: Untagged
@@ -26171,8 +26916,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 32.100006, y: 4}
-  m_SizeDelta: {x: -64.200005, y: -8}
+  m_AnchoredPosition: {x: 27.5, y: -5.4000015}
+  m_SizeDelta: {x: -109, y: -10.800001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2008820209
 MonoBehaviour:
@@ -26210,19 +26955,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: 860e17c43ca831041b16aa88851ff7d0, type: 3}
-    m_FontSize: 40
+    m_Font: {fileID: 12800000, guid: 8343ce9af93cea4449a0850690f2026d, type: 3}
+    m_FontSize: 41
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
+    m_MinSize: 16
+    m_MaxSize: 41
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
+    m_HorizontalOverflow: 1
     m_VerticalOverflow: 1
-    m_LineSpacing: 1.1
-  m_Text: "Yeniden Ba\u015Fla"
+    m_LineSpacing: 1
+  m_Text: "YEN\u0130DEN BA\u015ELA"
 --- !u!222 &2008820211
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -26231,6 +26976,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2008820207}
   m_CullTransparentMesh: 1
+--- !u!114 &2008820212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008820207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 0.101372555, g: 0.36235297, b: 0.49607843, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
 --- !u!1 &2012037339
 GameObject:
   m_ObjectHideFlags: 0
@@ -27314,6 +28074,7 @@ GameObject:
   - component: {fileID: 2082159708}
   - component: {fileID: 2082159707}
   - component: {fileID: 2082159706}
+  - component: {fileID: 2082159710}
   m_Layer: 0
   m_Name: "Ana Men\xFCButonu"
   m_TagString: Untagged
@@ -27339,8 +28100,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -170, y: -400}
-  m_SizeDelta: {x: 300, y: 80}
+  m_AnchoredPosition: {x: -185, y: -400}
+  m_SizeDelta: {x: 340, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2082159706
 MonoBehaviour:
@@ -27354,6 +28115,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e879551bd6e0a244b9a8b481637ac9e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButonEfekti
+  nabiz: 0
 --- !u!114 &2082159707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27376,10 +28138,10 @@ MonoBehaviour:
   m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
-    m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.92}
+    m_HighlightedColor: {r: 1.08, g: 1.08, b: 1.08, a: 1}
     m_PressedColor: {r: 0.85, g: 0.85, b: 0.85, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -27423,14 +28185,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.43137255, b: 0.65882355, a: 1}
+  m_Color: {r: 0.54901963, g: 0.43529412, b: 0.9019608, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c5b7aecaaf2c2474b877307721a19330, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dcd5a417c1595fd46b6e6fb04094b77f, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -27439,7 +28201,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2
+  m_PixelsPerUnitMultiplier: 1.6
 --- !u!222 &2082159709
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -27448,6 +28210,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2082159704}
   m_CullTransparentMesh: 1
+--- !u!114 &2082159710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2082159704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Outline
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 0.9}
+  m_EffectDistance: {x: 3, y: -3}
+  m_UseGraphicAlpha: 1
 --- !u!1 &2104952587
 GameObject:
   m_ObjectHideFlags: 0
@@ -27714,8 +28491,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 21, y: 4}
-  m_SizeDelta: {x: 33.6, y: 33.6}
+  m_AnchoredPosition: {x: 23.68, y: 3}
+  m_SizeDelta: {x: 35.52, y: 35.52}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &2142265842
 MonoBehaviour:

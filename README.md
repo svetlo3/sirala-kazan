@@ -1,5 +1,7 @@
 # Sırala Kazan
 
+Nisanur Özayaz - 2506127007 - Oyunlaştırma Final Projesi
+
 Oyunlaştırma dersi final projesi. ebebek mağazasında bebek ve çocuk kıyafetlerini bedenlerine göre küçükten büyüğe sıraladığın 2D bir Unity oyunu.
 
 - 3 bölüm: bebek bodyleri, çocuk pantolonları, çocuk ayakkabıları
@@ -16,4 +18,4 @@ Kullanılan görsel, ses ve font kaynakları `Assets/Kaynaklar/Kaynaklar.txt` do
 - Kıyafet ve mağaza görselleri: FreeSVG.org (Public Domain)
 - Sesler: Kenney Interface Sounds ve Music Jingles (CC0)
 - Müzik: Flowerbed Fields - Zane Little Music, OpenGameArt (CC0)
-- Yazı tipi: Mali - Cadson Demak, SIL Open Font License 1.1
+- Yazı tipleri: Mali - Cadson Demak (SIL Open Font License 1.1), Luckiest Guy - Astigmatic (Apache License 2.0)
