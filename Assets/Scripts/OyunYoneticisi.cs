@@ -55,12 +55,19 @@ public class OyunYoneticisi : MonoBehaviour
     public Text indirimYazisi;
     public Text kuponYazisi;
     public Text toplamYazisi;
-    public Text bolumSureleriYazisi;
+    public Text kuponKodu;
+    public GameObject kuponKoduKutusu;
+    public Text[] ozetSureleri;
+    public YildizGosterge[] ozetYildizlari;
     public Text yeniRozetYazisi;
     public RozetKarti[] sonucRozetleri;
     public InputField isimKutusu;
     public LiderlikTablosu liderlik;
     public Konfeti konfeti;
+
+    [Header("Çıkış")]
+    public GameObject cikisButonu;
+    public GameObject cikisPenceresi;
 
     [Header("Renkler")]
     public Color turuncu;
@@ -77,12 +84,16 @@ public class OyunYoneticisi : MonoBehaviour
     float bolumSuresi;
     float toplamSure;
     readonly List<float> bolumSureleri = new List<float>();
+    readonly List<int> turYildizlari = new List<int>();
 
     void Start()
     {
         Application.targetFrameRate = 60;
         siralama.yerDegisti += () => hamle++;
         siralama.siralandi += BolumBitti;
+#if UNITY_WEBGL && !UNITY_EDITOR
+        cikisButonu.SetActive(false);
+#endif
         AnaMenu();
     }
 
@@ -115,6 +126,7 @@ public class OyunYoneticisi : MonoBehaviour
         bolumBaslaPenceresi.SetActive(false);
         duraklatPenceresi.SetActive(false);
         bolumBittiPenceresi.SetActive(false);
+        cikisPenceresi.SetActive(false);
 
         bool oyunda = ekran == oyunEkrani;
         magaza.SetActive(oyunda);
@@ -174,6 +186,7 @@ public class OyunYoneticisi : MonoBehaviour
         toplamSure = 0;
         toplamPuan = 0;
         bolumSureleri.Clear();
+        turYildizlari.Clear();
     }
 
     void BolumuAc(int no)
@@ -248,6 +261,7 @@ public class OyunYoneticisi : MonoBehaviour
         SesYoneticisi.Cal(Ses.Seviye);
         int yildiz = YildizHesapla(adet, bolumSuresi);
         Kayit.YildizKaydet(bolumNo, yildiz);
+        turYildizlari.Add(yildiz);
 
         string bilgi = "Bölüm süresi: " + Kayit.SureYaz(bolumSuresi) + "\nHamle: " + hamle + "\n+" + kazanilan + " puan";
         if (turModu) bilgi += "\nToplam süre: " + Kayit.SureYaz(toplamSure);
@@ -303,14 +317,18 @@ public class OyunYoneticisi : MonoBehaviour
         indirimYazisi.text = indirim > 0 ? "%" + indirim + " İNDİRİM" : "Biraz daha hızlı!";
         indirimYazisi.fontSize = indirim > 0 ? 84 : 60;
         kuponYazisi.text = indirim > 0
-            ? "Tebrikler! Kupon kodun: BEDEN" + indirim + "\n(Kupon temsilidir - eğitim amaçlı oyun)"
-            : "%5 indirim için toplam süren " + bronzSure + " sn'nin altında olmalı.\nTekrar dene!";
+            ? "Tebrikler! Temsili kupon kodun:"
+            : "%5 indirim için toplam süren " + bronzSure + " sn'nin altında olmalı. Tekrar dene!";
+        kuponKoduKutusu.SetActive(indirim > 0);
+        kuponKodu.text = "BEDEN" + indirim;
         toplamYazisi.text = "Toplam: " + Kayit.SureYaz(toplamSure) + "   |   Puan: " + toplamPuan;
 
-        string sureler = "";
-        for (int i = 0; i < bolumSureleri.Count; i++)
-            sureler += (i + 1) + ". bölüm: " + Kayit.SureYaz(bolumSureleri[i]) + "\n";
-        bolumSureleriYazisi.text = sureler;
+        for (int i = 0; i < ozetSureleri.Length; i++)
+        {
+            bool oynandi = i < bolumSureleri.Count;
+            ozetSureleri[i].text = oynandi ? Kayit.SureYaz(bolumSureleri[i]) : "-";
+            ozetYildizlari[i].Goster(oynandi ? turYildizlari[i] : 0, oynandi);
+        }
 
         yeniRozetYazisi.text = yeniRozetler.Count > 0 ? "Yeni rozet kazandın!" : "Yeni rozet yok";
         int sira = 0;
@@ -320,8 +338,8 @@ public class OyunYoneticisi : MonoBehaviour
             rozet.gameObject.SetActive(yeni);
             if (!yeni) continue;
             rozet.Goster(true);
-            float x = (sira - (yeniRozetler.Count - 1) / 2f) * 150f;
-            ((RectTransform)rozet.transform).anchoredPosition = new Vector2(x, -100);
+            float x = (sira - (yeniRozetler.Count - 1) / 2f) * 95f;
+            ((RectTransform)rozet.transform).anchoredPosition = new Vector2(x, -150);
             sira++;
         }
         if (yeniRozetler.Count > 0) StartCoroutine(GecikmeliSes(Ses.Rozet, 0.5f));
@@ -341,6 +359,25 @@ public class OyunYoneticisi : MonoBehaviour
     {
         yield return new WaitForSecondsRealtime(sure);
         SesYoneticisi.Cal(ses);
+    }
+
+    public void CikisSor()
+    {
+        cikisPenceresi.SetActive(true);
+    }
+
+    public void CikisIptal()
+    {
+        cikisPenceresi.SetActive(false);
+    }
+
+    public void CikisYap()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 
     public void SkoruKaydet()
