@@ -22,6 +22,6 @@ public class SesButonu : MonoBehaviour
     void Guncelle()
     {
         if (ikon != null) ikon.sprite = Kayit.SesAcik ? acikIkon : kapaliIkon;
-        if (yazi != null) yazi.text = Kayit.SesAcik ? "Ses: Açık" : "Ses: Kapalı";
+        if (yazi != null) yazi.text = Kayit.SesAcik ? "SES: AÇIK" : "SES: KAPALI";
     }
 }

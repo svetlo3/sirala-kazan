@@ -150,7 +150,7 @@ public class OyunYoneticisi : MonoBehaviour
             bool acikMi = i < acik;
             bolumButonlari[i].interactable = acikMi;
             bolumButonlari[i].image.color = acikMi ? turuncu : gri;
-            bolumButonlari[i].GetComponentInChildren<Text>().text = acikMi ? "Oyna" : "Kilitli";
+            bolumButonlari[i].GetComponentInChildren<Text>().text = acikMi ? "OYNA" : "KİLİTLİ";
             if (i < bolumKartYildizlari.Length) bolumKartYildizlari[i].Goster(Kayit.Yildiz(i), false);
         }
     }
